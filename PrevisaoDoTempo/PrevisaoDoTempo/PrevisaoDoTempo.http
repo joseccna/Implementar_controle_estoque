@@ -1,0 +1,6 @@
+@PrevisaoDoTempo_HostAddress = http://localhost:5197
+
+GET {{PrevisaoDoTempo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
